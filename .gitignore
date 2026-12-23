@@ -221,3 +221,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# raw NASA data, download it yourself (see README)
+data/*
+!data/.gitkeep
+.vscode/
